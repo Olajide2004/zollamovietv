@@ -1,0 +1,60 @@
+<LinearLayout
+	xmlns:android="http://schemas.android.com/apk/res/android"
+	xmlns:app="http://schemas.android.com/apk/res-auto"
+	xmlns:tools="http://schemas.android.com/tools"
+	android:layout_width="match_parent"
+	android:layout_height="match_parent"
+	android:orientation="vertical">
+	<LinearLayout
+		android:id="@+id/linear_corners"
+		android:layout_width="match_parent"
+		android:layout_height="match_parent"
+		android:padding="@dimen/cyfr8dp"
+		android:orientation="vertical">
+		<com.google.android.material.tabs.TabLayout
+			android:id="@+id/track_selection_dialog_tab_layout"
+			android:layout_width="match_parent"
+			android:layout_height="wrap_content"
+			app:tabGravity="fill"
+			app:tabMode="fixed"
+			app:tabIndicatorHeight="@dimen/cyfr3dp"
+			app:tabIndicatorColor="@android:color/holo_blue_light"
+			app:tabSelectedTextColor="@android:color/black"
+			app:tabTextColor="@android:color/darker_gray"
+			app:tabTextAppearance="@android:style/TextAppearance.Widget.TabWidget" />
+		<androidx.viewpager.widget.ViewPager
+			android:id="@+id/track_selection_dialog_view_pager"
+			android:layout_width="match_parent"
+			android:layout_height="match_parent"
+			android:padding="@dimen/cyfr8dp"
+			android:layout_weight="1" />
+		<LinearLayout
+			android:id="@+id/linear_buttons"
+			android:layout_width="match_parent"
+			android:layout_height="wrap_content"
+			android:paddingTop="@dimen/cyfr8dp"
+			android:paddingBottom="@dimen/cyfr8dp"
+			android:gravity="center_horizontal|center_vertical"
+			android:orientation="horizontal">
+			<Button
+				android:id="@+id/track_selection_dialog_cancel_button"
+				android:layout_width="wrap_content"
+				android:layout_height="wrap_content"
+				android:layout_marginRight="@dimen/cyfr10dp"
+				android:padding="@dimen/cyfr8dp"
+				android:text="Cancel"
+				android:textSize="@dimen/cyfr12sp"
+				android:textStyle="bold"
+				android:textColor="#C8DFEA" />
+			<Button
+				android:id="@+id/track_selection_dialog_ok_button"
+				android:layout_width="wrap_content"
+				android:layout_height="wrap_content"
+				android:padding="@dimen/cyfr8dp"
+				android:text="Select Track"
+				android:textSize="@dimen/cyfr12sp"
+				android:textStyle="bold"
+				android:textColor="#C8DFEA" />
+		</LinearLayout>
+	</LinearLayout>
+</LinearLayout>

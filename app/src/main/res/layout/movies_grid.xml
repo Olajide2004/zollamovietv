@@ -1,0 +1,49 @@
+<LinearLayout
+	xmlns:android="http://schemas.android.com/apk/res/android"
+	xmlns:app="http://schemas.android.com/apk/res-auto"
+	xmlns:tools="http://schemas.android.com/tools"
+	android:layout_width="match_parent"
+	android:layout_height="match_parent"
+	android:orientation="vertical">
+	<RelativeLayout
+		android:id="@+id/linear_base"
+		android:layout_width="@dimen/cyfr110dp"
+		android:layout_height="wrap_content"
+		android:layout_margin="@dimen/cyfr5dp"
+		android:background="@android:color/transparent"
+		android:orientation="vertical">
+		<androidx.cardview.widget.CardView
+			android:id="@+id/cardview_main"
+			android:layout_width="@dimen/cyfr110dp"
+			android:layout_height="@dimen/cyfr170dp"
+			app:cardElevation="0dp"
+			app:cardCornerRadius="@dimen/cyfr15dp">
+			<ImageView
+				android:id="@+id/imageview_poster"
+				android:focusable="false"
+				android:layout_width="@dimen/cyfr110dp"
+				android:layout_height="@dimen/cyfr170dp"
+				android:src="@drawable/default_image"
+				android:scaleType="centerCrop" />
+		</androidx.cardview.widget.CardView>
+		<LinearLayout
+			android:id="@+id/linear_shadow"
+			android:layout_width="@dimen/cyfr110dp"
+			android:layout_height="@dimen/cyfr170dp"
+			android:padding="@dimen/cyfr8dp"
+			android:gravity="center_horizontal|bottom"
+			android:orientation="horizontal">
+			<TextView
+				android:id="@+id/textview_title"
+				android:focusable="false"
+				android:layout_width="match_parent"
+				android:layout_height="wrap_content"
+				android:gravity="center_horizontal|center_vertical"
+				android:text="Title"
+				android:textSize="@dimen/cyfr14sp"
+				android:textStyle="bold"
+				android:textColor="#FFFFFF"
+				android:singleLine="true" />
+		</LinearLayout>
+	</RelativeLayout>
+</LinearLayout>

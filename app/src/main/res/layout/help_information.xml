@@ -1,0 +1,246 @@
+<LinearLayout
+	xmlns:android="http://schemas.android.com/apk/res/android"
+	xmlns:app="http://schemas.android.com/apk/res-auto"
+	xmlns:tools="http://schemas.android.com/tools"
+	android:layout_width="match_parent"
+	android:layout_height="match_parent"
+	android:orientation="vertical"
+	android:id="@+id/_main">
+	<LinearLayout
+		android:id="@+id/linear_base"
+		android:layout_width="match_parent"
+		android:layout_height="match_parent"
+		android:orientation="horizontal">
+		<ScrollView
+			android:id="@+id/vscroll1"
+			android:layout_width="match_parent"
+			android:layout_height="match_parent">
+			<LinearLayout
+				android:id="@+id/linear_main"
+				android:layout_width="match_parent"
+				android:layout_height="wrap_content"
+				android:orientation="vertical">
+				<LinearLayout
+					android:id="@+id/linear2"
+					android:layout_width="match_parent"
+					android:layout_height="wrap_content"
+					android:layout_marginTop="@dimen/cyfr15dp"
+					android:padding="@dimen/cyfr8dp"
+					android:gravity="center_horizontal|center_vertical"
+					android:orientation="vertical">
+					<LinearLayout
+						android:id="@+id/linear3"
+						android:layout_width="match_parent"
+						android:layout_height="@dimen/cyfr100dp"
+						android:padding="@dimen/cyfr3dp"
+						android:gravity="center_horizontal|center_vertical"
+						android:orientation="horizontal">
+						<ImageView
+							android:id="@+id/imageview1"
+							android:layout_width="@dimen/cyfr100dp"
+							android:layout_height="@dimen/cyfr100dp"
+							android:src="@drawable/logo"
+							android:scaleType="fitCenter" />
+						<TextView
+							android:id="@+id/textview_m"
+							android:layout_width="wrap_content"
+							android:layout_height="wrap_content"
+							android:layout_marginRight="@dimen/cyfr8dp"
+							android:padding="@dimen/cyfr3dp"
+							android:text="M"
+							android:textSize="@dimen/cyfr40sp"
+							android:textStyle="bold"
+							android:textColor="#FFFFFF" />
+						<TextView
+							android:id="@+id/textview_o"
+							android:layout_width="wrap_content"
+							android:layout_height="wrap_content"
+							android:layout_marginRight="@dimen/cyfr8dp"
+							android:padding="@dimen/cyfr3dp"
+							android:text="O"
+							android:textSize="@dimen/cyfr40sp"
+							android:textStyle="bold"
+							android:textColor="#FFFFFF" />
+						<TextView
+							android:id="@+id/textview_v"
+							android:layout_width="wrap_content"
+							android:layout_height="wrap_content"
+							android:layout_marginRight="@dimen/cyfr8dp"
+							android:padding="@dimen/cyfr3dp"
+							android:text="V"
+							android:textSize="@dimen/cyfr40sp"
+							android:textStyle="bold"
+							android:textColor="#FFFFFF" />
+						<TextView
+							android:id="@+id/textview_i"
+							android:layout_width="wrap_content"
+							android:layout_height="wrap_content"
+							android:layout_marginRight="@dimen/cyfr8dp"
+							android:padding="@dimen/cyfr3dp"
+							android:text="I"
+							android:textSize="@dimen/cyfr40sp"
+							android:textStyle="bold"
+							android:textColor="#FFFFFF" />
+						<TextView
+							android:id="@+id/textview_e"
+							android:layout_width="wrap_content"
+							android:layout_height="wrap_content"
+							android:layout_marginRight="@dimen/cyfr8dp"
+							android:padding="@dimen/cyfr3dp"
+							android:text="E"
+							android:textSize="@dimen/cyfr40sp"
+							android:textStyle="bold"
+							android:textColor="#F71B24" />
+						<TextView
+							android:id="@+id/textview_1"
+							android:layout_width="wrap_content"
+							android:layout_height="wrap_content"
+							android:padding="@dimen/cyfr3dp"
+							android:text="+"
+							android:textSize="@dimen/cyfr40sp"
+							android:textStyle="bold"
+							android:textColor="#F71B24" />
+					</LinearLayout>
+				</LinearLayout>
+				<LinearLayout
+					android:id="@+id/linear5"
+					android:layout_width="match_parent"
+					android:layout_height="wrap_content"
+					android:paddingLeft="@dimen/cyfr20dp"
+					android:paddingTop="@dimen/cyfr8dp"
+					android:paddingRight="@dimen/cyfr20dp"
+					android:paddingBottom="@dimen/cyfr8dp"
+					android:orientation="vertical">
+					<LinearLayout
+						android:id="@+id/linear_title_1"
+						android:layout_width="match_parent"
+						android:layout_height="@dimen/cyfr50dp"
+						android:layout_marginTop="@dimen/cyfr5dp"
+						android:layout_marginBottom="@dimen/cyfr5dp"
+						android:padding="@dimen/cyfr8dp"
+						android:gravity="center_vertical"
+						android:orientation="horizontal">
+						<TextView
+							android:id="@+id/textview_title_1"
+							android:layout_width="wrap_content"
+							android:layout_height="wrap_content"
+							android:layout_marginLeft="@dimen/cyfr6dp"
+							android:layout_marginRight="@dimen/cyfr6dp"
+							android:text="Getting Started"
+							android:textSize="@dimen/cyfr14sp"
+							android:textStyle="bold"
+							android:textColor="#FFFFFF" />
+					</LinearLayout>
+					<LinearLayout
+						android:id="@+id/linear_description_1"
+						android:layout_width="match_parent"
+						android:layout_height="wrap_content"
+						android:layout_marginBottom="@dimen/cyfr5dp"
+						android:padding="@dimen/cyfr8dp"
+						android:orientation="vertical">
+						<TextView
+							android:id="@+id/textview_description_title_1"
+							android:layout_width="wrap_content"
+							android:layout_height="wrap_content"
+							android:layout_marginLeft="@dimen/cyfr6dp"
+							android:layout_marginTop="@dimen/cyfr5dp"
+							android:layout_marginRight="@dimen/cyfr6dp"
+							android:text="Learn how to set up and sign out of your\nMovies+ account on your Android device."
+							android:textSize="@dimen/cyfr14sp"
+							android:textStyle="bold"
+							android:textColor="#FFFFFF" />
+						<TextView
+							android:id="@+id/textview_description_base_title_1"
+							android:layout_width="wrap_content"
+							android:layout_height="wrap_content"
+							android:layout_marginLeft="@dimen/cyfr6dp"
+							android:layout_marginTop="@dimen/cyfr5dp"
+							android:layout_marginRight="@dimen/cyfr6dp"
+							android:layout_marginBottom="@dimen/cyfr15dp"
+							android:text="You can get the Movies+ app from the [Comingsoon] on\nphones and tablets with Android OS version 5 (Lollipop)\nor later. To get the latest version of the app, your device\nmust have Android OS version 7 (Nougat) or later\ninstalled.\n\nTo get the Movies+ app:\n\n- Open the [Comingsoon], then search for &quot;Movies+&quot;\n\nIn the list, find and tap the Movies+ app.\n\n2- Tap Install.\n3- Exit the [Comingsoon].\n4- Go to your device's home screen or apps list, then tap the Movies+ app.\n\nEnter your email and password, then tap Sign In. If you aren't a Movies+ member, learn how to sign up."
+							android:textSize="@dimen/cyfr11sp"
+							android:textColor="#FFFFFF" />
+					</LinearLayout>
+					<LinearLayout
+						android:id="@+id/linear_description_2"
+						android:layout_width="match_parent"
+						android:layout_height="wrap_content"
+						android:layout_marginBottom="@dimen/cyfr10dp"
+						android:padding="@dimen/cyfr8dp"
+						android:orientation="vertical">
+						<TextView
+							android:id="@+id/textview_description_title_2"
+							android:layout_width="wrap_content"
+							android:layout_height="wrap_content"
+							android:layout_marginLeft="@dimen/cyfr6dp"
+							android:layout_marginTop="@dimen/cyfr5dp"
+							android:layout_marginRight="@dimen/cyfr6dp"
+							android:text="How to sign up for Movies+"
+							android:textSize="@dimen/cyfr14sp"
+							android:textStyle="bold"
+							android:textColor="#FFFFFF" />
+						<TextView
+							android:id="@+id/textview_description_base_title_2"
+							android:layout_width="wrap_content"
+							android:layout_height="wrap_content"
+							android:layout_marginLeft="@dimen/cyfr6dp"
+							android:layout_marginTop="@dimen/cyfr5dp"
+							android:layout_marginRight="@dimen/cyfr6dp"
+							android:layout_marginBottom="@dimen/cyfr5dp"
+							android:text="Join the millions of subscribers around the world who enjoy unlimited award-winning TV shows, movies, documentaries, and more.\n\nSigning up for a Movies+ account is easy! Follow the steps below.\n\n1- Go to your device's home screen or apps list, then tap the Movies+ app.\n2- Enter a username, email and password, then tap Sign\nUp.\n\nYou'll be notified to verify your email adress once this is done follow the Sign-In Process above."
+							android:textSize="@dimen/cyfr11sp"
+							android:textColor="#FFFFFF" />
+					</LinearLayout>
+					<LinearLayout
+						android:id="@+id/linear_title_3"
+						android:layout_width="match_parent"
+						android:layout_height="@dimen/cyfr50dp"
+						android:layout_marginBottom="@dimen/cyfr5dp"
+						android:padding="@dimen/cyfr8dp"
+						android:gravity="center_vertical"
+						android:orientation="horizontal">
+						<TextView
+							android:id="@+id/textview_title_3"
+							android:layout_width="wrap_content"
+							android:layout_height="wrap_content"
+							android:layout_marginLeft="@dimen/cyfr6dp"
+							android:layout_marginRight="@dimen/cyfr6dp"
+							android:text="Troubleshooting"
+							android:textSize="@dimen/cyfr14sp"
+							android:textStyle="bold"
+							android:textColor="#FFFFFF" />
+					</LinearLayout>
+					<LinearLayout
+						android:id="@+id/linear_description_3"
+						android:layout_width="match_parent"
+						android:layout_height="wrap_content"
+						android:padding="@dimen/cyfr8dp"
+						android:orientation="vertical">
+						<TextView
+							android:id="@+id/textview_description_title_3"
+							android:layout_width="wrap_content"
+							android:layout_height="wrap_content"
+							android:layout_marginLeft="@dimen/cyfr6dp"
+							android:layout_marginTop="@dimen/cyfr5dp"
+							android:layout_marginRight="@dimen/cyfr6dp"
+							android:text="Fix a problem on your Android phone or tablet"
+							android:textSize="@dimen/cyfr14sp"
+							android:textStyle="bold"
+							android:textColor="#FFFFFF" />
+						<TextView
+							android:id="@+id/textview_description_base_title_3"
+							android:layout_width="wrap_content"
+							android:layout_height="wrap_content"
+							android:layout_marginLeft="@dimen/cyfr6dp"
+							android:layout_marginTop="@dimen/cyfr5dp"
+							android:layout_marginRight="@dimen/cyfr6dp"
+							android:layout_marginBottom="@dimen/cyfr5dp"
+							android:text="If Movies+ isn't working on your Android phone or tablet, you can often fix the problem with these basic troubleshooting steps.\n\nTurn your device off, then back on\n\n1- Turn off your phone or tablet. Make sure it's turned off, not just locked.\n2- Turn it back on.\n3- Try Movies+ again.\nClear the Movies+ app data\n\nResetting the app will delete any resume, favorites or custom settings saved to your device and sign you out of Movies+.\n\n1- Go to your device's home screen or apps list.\n2- Tap and hold the Movies+ app, then tap App info.\n3- Tap Storage &amp; cache &gt; Clear storage &gt; OK.\n4- Try Movies+ again.\n\nNote: The steps to clear an app's data may be different for your device. For help, check the manual that came with your device or contact the company that made it."
+							android:textSize="@dimen/cyfr11sp"
+							android:textColor="#FFFFFF" />
+					</LinearLayout>
+				</LinearLayout>
+			</LinearLayout>
+		</ScrollView>
+	</LinearLayout>
+</LinearLayout>

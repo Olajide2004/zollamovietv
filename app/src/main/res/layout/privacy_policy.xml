@@ -1,0 +1,558 @@
+<LinearLayout
+	xmlns:android="http://schemas.android.com/apk/res/android"
+	xmlns:app="http://schemas.android.com/apk/res-auto"
+	xmlns:tools="http://schemas.android.com/tools"
+	android:layout_width="match_parent"
+	android:layout_height="match_parent"
+	android:orientation="vertical"
+	android:id="@+id/_main">
+	<LinearLayout
+		android:id="@+id/linear_base"
+		android:layout_width="match_parent"
+		android:layout_height="match_parent"
+		android:background="#111111"
+		android:orientation="horizontal">
+		<ScrollView
+			android:id="@+id/vscroll1"
+			android:layout_width="match_parent"
+			android:layout_height="match_parent">
+			<LinearLayout
+				android:id="@+id/linear_main"
+				android:layout_width="match_parent"
+				android:layout_height="wrap_content"
+				android:orientation="vertical">
+				<LinearLayout
+					android:id="@+id/linear3"
+					android:layout_width="match_parent"
+					android:layout_height="wrap_content"
+					android:layout_marginLeft="@dimen/cyfr5dp"
+					android:layout_marginTop="@dimen/cyfr25dp"
+					android:layout_marginRight="@dimen/cyfr5dp"
+					android:padding="@dimen/cyfr8dp"
+					android:orientation="horizontal">
+					<TextView
+						android:id="@+id/textview1"
+						android:layout_width="wrap_content"
+						android:layout_height="wrap_content"
+						android:text="Privacy Policy MoviesPlus"
+						android:textSize="@dimen/cyfr18sp"
+						android:textStyle="bold"
+						android:textColor="#F71B24" />
+				</LinearLayout>
+				<LinearLayout
+					android:id="@+id/linear4"
+					android:layout_width="match_parent"
+					android:layout_height="wrap_content"
+					android:layout_marginLeft="@dimen/cyfr5dp"
+					android:layout_marginRight="@dimen/cyfr5dp"
+					android:paddingLeft="@dimen/cyfr8dp"
+					android:paddingRight="@dimen/cyfr8dp"
+					android:orientation="horizontal">
+					<ImageView
+						android:id="@+id/imageview1"
+						android:layout_width="@dimen/cyfr80dp"
+						android:layout_height="@dimen/cyfr80dp"
+						android:src="@drawable/logo"
+						android:scaleType="fitCenter" />
+				</LinearLayout>
+				<LinearLayout
+					android:id="@+id/linear5"
+					android:layout_width="match_parent"
+					android:layout_height="wrap_content"
+					android:layout_marginLeft="@dimen/cyfr5dp"
+					android:layout_marginRight="@dimen/cyfr5dp"
+					android:padding="@dimen/cyfr8dp"
+					android:orientation="horizontal">
+					<TextView
+						android:id="@+id/textview2"
+						android:layout_width="wrap_content"
+						android:layout_height="wrap_content"
+						android:text="Privacy Policy\nLast updated: November 01, 2025"
+						android:textSize="@dimen/cyfr16sp"
+						android:textStyle="bold"
+						android:textColor="#F71B24" />
+				</LinearLayout>
+				<LinearLayout
+					android:id="@+id/linear6"
+					android:layout_width="match_parent"
+					android:layout_height="wrap_content"
+					android:layout_marginLeft="@dimen/cyfr5dp"
+					android:layout_marginRight="@dimen/cyfr5dp"
+					android:padding="@dimen/cyfr8dp"
+					android:orientation="horizontal">
+					<TextView
+						android:id="@+id/textview3"
+						android:layout_width="wrap_content"
+						android:layout_height="wrap_content"
+						android:text="This Privacy Policy describes Our policies and procedures on the collection, use and disclosure of Your information when You use\n the Service and tells You about Your privacy rights and how the\nlaw protects You.\n\nWe use Your Personal data to provide and improve the Service.\nBy using the Service, You agree to the collection and use of\ninformation in accordance with this Privacy Policy.\n_ _ _ _ _ _ _ _ _ _ _ _ _ _"
+						android:textSize="@dimen/cyfr11sp"
+						android:textColor="#FFFFFF" />
+				</LinearLayout>
+				<LinearLayout
+					android:id="@+id/linear7"
+					android:layout_width="match_parent"
+					android:layout_height="wrap_content"
+					android:layout_marginLeft="@dimen/cyfr5dp"
+					android:layout_marginRight="@dimen/cyfr5dp"
+					android:padding="@dimen/cyfr8dp"
+					android:orientation="horizontal">
+					<TextView
+						android:id="@+id/textview4"
+						android:layout_width="wrap_content"
+						android:layout_height="wrap_content"
+						android:text="• Collecting and Using YourPersonal Data"
+						android:textSize="@dimen/cyfr14sp"
+						android:textStyle="bold"
+						android:textColor="#FFFFFF" />
+				</LinearLayout>
+				<LinearLayout
+					android:id="@+id/linear8"
+					android:layout_width="match_parent"
+					android:layout_height="wrap_content"
+					android:layout_marginLeft="@dimen/cyfr5dp"
+					android:layout_marginRight="@dimen/cyfr5dp"
+					android:padding="@dimen/cyfr8dp"
+					android:orientation="horizontal">
+					<TextView
+						android:id="@+id/textview5"
+						android:layout_width="wrap_content"
+						android:layout_height="wrap_content"
+						android:text="- Types of Data Collected"
+						android:textSize="@dimen/cyfr12sp"
+						android:textStyle="bold"
+						android:textColor="#FFFFFF" />
+				</LinearLayout>
+				<LinearLayout
+					android:id="@+id/linear9"
+					android:layout_width="match_parent"
+					android:layout_height="wrap_content"
+					android:layout_marginLeft="@dimen/cyfr5dp"
+					android:layout_marginRight="@dimen/cyfr5dp"
+					android:padding="@dimen/cyfr8dp"
+					android:orientation="horizontal">
+					<TextView
+						android:id="@+id/textview6"
+						android:layout_width="wrap_content"
+						android:layout_height="wrap_content"
+						android:text="While using Our Service, We may ask You to provide Us with\ncertain personally identifiable information that can be used to contact or identify You. Personally identifiable information may include, but is not limited to:\n\nEmail address\n~ Name/Username\n\nwe will not collect your password but you have to create a new password!\n\n*Note: Do not share your email password\n\n&quot;However, we keep your data secure in the Firebase database.\nWe do not give your email to any third party.&quot;\n_ _ _ _ _ _ _ _ _ _ _ _ _ _"
+						android:textSize="@dimen/cyfr11sp"
+						android:textColor="#FFFFFF" />
+				</LinearLayout>
+				<LinearLayout
+					android:id="@+id/linear10"
+					android:layout_width="match_parent"
+					android:layout_height="wrap_content"
+					android:layout_marginLeft="@dimen/cyfr5dp"
+					android:layout_marginRight="@dimen/cyfr5dp"
+					android:padding="@dimen/cyfr8dp"
+					android:orientation="horizontal">
+					<TextView
+						android:id="@+id/textview7"
+						android:layout_width="wrap_content"
+						android:layout_height="wrap_content"
+						android:text="• Usage Data"
+						android:textSize="@dimen/cyfr14sp"
+						android:textStyle="bold"
+						android:textColor="#FFFFFF" />
+				</LinearLayout>
+				<LinearLayout
+					android:id="@+id/linear11"
+					android:layout_width="match_parent"
+					android:layout_height="wrap_content"
+					android:layout_marginLeft="@dimen/cyfr5dp"
+					android:layout_marginRight="@dimen/cyfr5dp"
+					android:padding="@dimen/cyfr8dp"
+					android:orientation="horizontal">
+					<TextView
+						android:id="@+id/textview8"
+						android:layout_width="wrap_content"
+						android:layout_height="wrap_content"
+						android:text="Usage Data is collected automatically when using the Service.\n\nUsage Data may include information such as Your Device's\nInternet Protocol address (e.g. IP address), unique device\nidentifiers and other diagnostic data.\n\nWhen You access the Service by or through a mobile device,\nWe may collect certain information automatically, including, the\ntype of mobile device You use, Your mobile device unique ID, the\nIP address of Your mobile device, unique device identifiers and other diagnostic data.\n_ _ _ _ _ _ _ _ _ _ _ _ _ _"
+						android:textSize="@dimen/cyfr11sp"
+						android:textColor="#FFFFFF" />
+				</LinearLayout>
+				<LinearLayout
+					android:id="@+id/linear12"
+					android:layout_width="match_parent"
+					android:layout_height="wrap_content"
+					android:layout_marginLeft="@dimen/cyfr5dp"
+					android:layout_marginRight="@dimen/cyfr5dp"
+					android:padding="@dimen/cyfr8dp"
+					android:orientation="horizontal">
+					<TextView
+						android:id="@+id/textview9"
+						android:layout_width="wrap_content"
+						android:layout_height="wrap_content"
+						android:text="• Use of Your Personal Data"
+						android:textSize="@dimen/cyfr14sp"
+						android:textStyle="bold"
+						android:textColor="#FFFFFF" />
+				</LinearLayout>
+				<LinearLayout
+					android:id="@+id/linear13"
+					android:layout_width="match_parent"
+					android:layout_height="wrap_content"
+					android:layout_marginLeft="@dimen/cyfr5dp"
+					android:layout_marginRight="@dimen/cyfr5dp"
+					android:padding="@dimen/cyfr8dp"
+					android:orientation="horizontal">
+					<TextView
+						android:id="@+id/textview10"
+						android:layout_width="wrap_content"
+						android:layout_height="wrap_content"
+						android:text="The Company may use Personal Data for the following purposes:"
+						android:textSize="@dimen/cyfr12sp"
+						android:textStyle="bold"
+						android:textColor="#FFFFFF" />
+				</LinearLayout>
+				<LinearLayout
+					android:id="@+id/linear14"
+					android:layout_width="match_parent"
+					android:layout_height="wrap_content"
+					android:layout_marginLeft="@dimen/cyfr5dp"
+					android:layout_marginRight="@dimen/cyfr5dp"
+					android:padding="@dimen/cyfr8dp"
+					android:orientation="horizontal">
+					<TextView
+						android:id="@+id/textview11"
+						android:layout_width="wrap_content"
+						android:layout_height="wrap_content"
+						android:text="To provide and maintain our Service, including to monitor the\nusage of our Service.\n\n- To manage Your Account: to manage Your registration as a\nuser of the Service. The Personal Data You provide can give\nYou access to different functionalities of the Service that are available to You as a registered user.\n\nFor the performance of a contract: the development,\ncompliance and undertaking of the purchase contract for the products, items or services You have purchased or of any other contract with Us through the Service.\n\n- To contact You: To contact You by email, or other equivalent\nforms of electronic communication, such as a mobile application's push notifications regarding updates or informative communications related to the functionalities, products or contracted services, including the security updates, when\nnecessary or reasonable for their implementation.\n\n- To provide You with news, special offers and general\ninformation about other goods, services and events which we offer that are similar to those that you have already purchased or enquired about unless You have opted not to receive such information.\n\nTo manage Your requests: To attend and manage Your\nrequests to Us.\n\n- For other purposes: We may use Your information for other purposes, such as data analysis, identifying usage trends, determining the effectiveness of our promotional campaigns\nand to evaluate and improve our Service, products, services, marketing and your experience.\n_ _ _ _ _ _ _ _ _ _ _ _ _ _"
+						android:textSize="@dimen/cyfr11sp"
+						android:textColor="#FFFFFF" />
+				</LinearLayout>
+				<LinearLayout
+					android:id="@+id/linear15"
+					android:layout_width="match_parent"
+					android:layout_height="wrap_content"
+					android:layout_marginLeft="@dimen/cyfr5dp"
+					android:layout_marginRight="@dimen/cyfr5dp"
+					android:padding="@dimen/cyfr8dp"
+					android:orientation="horizontal">
+					<TextView
+						android:id="@+id/textview12"
+						android:layout_width="wrap_content"
+						android:layout_height="wrap_content"
+						android:text="• We may share Your personal information in the following situations:"
+						android:textSize="@dimen/cyfr14sp"
+						android:textStyle="bold"
+						android:textColor="#FFFFFF" />
+				</LinearLayout>
+				<LinearLayout
+					android:id="@+id/linear16"
+					android:layout_width="match_parent"
+					android:layout_height="wrap_content"
+					android:layout_marginLeft="@dimen/cyfr5dp"
+					android:layout_marginRight="@dimen/cyfr5dp"
+					android:padding="@dimen/cyfr8dp"
+					android:orientation="horizontal">
+					<TextView
+						android:id="@+id/textview13"
+						android:layout_width="wrap_content"
+						android:layout_height="wrap_content"
+						android:text="- With Service Providers: We may share Your personal\ninformation with Service Providers to monitor and analyze the\nuse of our Service, to contact You.\n\n-For business transfers: We may share or transfer Your\npersonal information in connection with, or during negotiations\nof, any merger, sale of Company assets, financing, or\nacquisition of all or a portion of Our business to another\ncompany.\n\n- With Affiliates: We may share Your information with Our\naffiliates, in which case we will require those affiliates to honor\nthis Privacy Policy. Affiliates include Our parent company\nand any other subsidiaries, joint venture partners or other companies that We control or that are under common control\nwith Us.\n\n- With business partners: We may share Your information with Our business partners to offer You certain products, services or promotions.\n\n- With other users: when You share personal information or otherwise interact in the comments section with other users, such information may be viewed by all users and may be\npublicly distributed outside.\n\n- With Your consent: We may disclose Your personal information for any other purpose with Your consent.\n_ _ _ _ _ _ _ _ _ _ _ _ _ _"
+						android:textSize="@dimen/cyfr11sp"
+						android:textColor="#FFFFFF" />
+				</LinearLayout>
+				<LinearLayout
+					android:id="@+id/linear17"
+					android:layout_width="match_parent"
+					android:layout_height="wrap_content"
+					android:layout_marginLeft="@dimen/cyfr5dp"
+					android:layout_marginRight="@dimen/cyfr5dp"
+					android:padding="@dimen/cyfr8dp"
+					android:orientation="horizontal">
+					<TextView
+						android:id="@+id/textview14"
+						android:layout_width="wrap_content"
+						android:layout_height="wrap_content"
+						android:text="• Retention of Your Personal Data"
+						android:textSize="@dimen/cyfr14sp"
+						android:textStyle="bold"
+						android:textColor="#FFFFFF" />
+				</LinearLayout>
+				<LinearLayout
+					android:id="@+id/linear18"
+					android:layout_width="match_parent"
+					android:layout_height="wrap_content"
+					android:layout_marginLeft="@dimen/cyfr5dp"
+					android:layout_marginRight="@dimen/cyfr5dp"
+					android:padding="@dimen/cyfr8dp"
+					android:orientation="horizontal">
+					<TextView
+						android:id="@+id/textview15"
+						android:layout_width="wrap_content"
+						android:layout_height="wrap_content"
+						android:text="The Company will retain Your Personal Data only for as long as\nis necessary for the purposes set out in this Privacy Policy. We\nwill retain and use Your Personal Data to the extent necessary\nto comply with our legal obligations (for example, if we are\nrequired to retain your data to comply with applicable laws),\nresolve disputes, and enforce our legal agreements and policies.\n\nThe Company will also retain Usage Data for internal analysis purposes. Usage Data is generally retained for a shorter period\nof time, except when this data is used to strengthen the security or to improve the functionality of Our Service, or We are legally obligated to retain this data for longer time periods.\n_ _ _ _ _ _ _ _ _ _ _ _ _ _"
+						android:textSize="@dimen/cyfr11sp"
+						android:textColor="#FFFFFF" />
+				</LinearLayout>
+				<LinearLayout
+					android:id="@+id/linear19"
+					android:layout_width="match_parent"
+					android:layout_height="wrap_content"
+					android:layout_marginLeft="@dimen/cyfr5dp"
+					android:layout_marginRight="@dimen/cyfr5dp"
+					android:padding="@dimen/cyfr8dp"
+					android:orientation="horizontal">
+					<TextView
+						android:id="@+id/textview16"
+						android:layout_width="wrap_content"
+						android:layout_height="wrap_content"
+						android:text="• Transfer of Your Personal Data"
+						android:textSize="@dimen/cyfr14sp"
+						android:textStyle="bold"
+						android:textColor="#FFFFFF" />
+				</LinearLayout>
+				<LinearLayout
+					android:id="@+id/linear20"
+					android:layout_width="match_parent"
+					android:layout_height="wrap_content"
+					android:layout_marginLeft="@dimen/cyfr5dp"
+					android:layout_marginRight="@dimen/cyfr5dp"
+					android:padding="@dimen/cyfr8dp"
+					android:orientation="horizontal">
+					<TextView
+						android:id="@+id/textview17"
+						android:layout_width="wrap_content"
+						android:layout_height="wrap_content"
+						android:text="Your information, including Personal Data, is processed at the\nCompany's operating offices and in any other places where\nthe parties involved in the processing are located. It means that\nthis information may be transferred to -- and maintained on -- computers located outside of Your state, province, country or\nother governmental jurisdiction where the data protection laws\nmay differ than those from Your jurisdiction.\n\nYour consent to this Privacy Policy followed by Your submission\nof such information represents Your agreement to that transfer.\n\nThe Company will take all steps reasonably necessary to ensure that Your data is treated securely and in accordance with this Privacy Policy and no transfer of Your Personal Data will take\nplace to an organization or a country unless there are adequate controls in place including the security of Your data and other personal information.\n_ _ _ _ _ _ _ _ _ _ _ _ _ _"
+						android:textSize="@dimen/cyfr11sp"
+						android:textColor="#FFFFFF" />
+				</LinearLayout>
+				<LinearLayout
+					android:id="@+id/linear22"
+					android:layout_width="match_parent"
+					android:layout_height="wrap_content"
+					android:layout_marginLeft="@dimen/cyfr5dp"
+					android:layout_marginRight="@dimen/cyfr5dp"
+					android:padding="@dimen/cyfr8dp"
+					android:orientation="horizontal">
+					<TextView
+						android:id="@+id/textview18"
+						android:layout_width="wrap_content"
+						android:layout_height="wrap_content"
+						android:text="• Disclosure of Your Personal Data"
+						android:textSize="@dimen/cyfr14sp"
+						android:textStyle="bold"
+						android:textColor="#FFFFFF" />
+				</LinearLayout>
+				<LinearLayout
+					android:id="@+id/linear23"
+					android:layout_width="match_parent"
+					android:layout_height="wrap_content"
+					android:layout_marginLeft="@dimen/cyfr5dp"
+					android:layout_marginRight="@dimen/cyfr5dp"
+					android:padding="@dimen/cyfr8dp"
+					android:orientation="horizontal">
+					<TextView
+						android:id="@+id/textview19"
+						android:layout_width="wrap_content"
+						android:layout_height="wrap_content"
+						android:text="- Business Transactions"
+						android:textSize="@dimen/cyfr12sp"
+						android:textStyle="bold"
+						android:textColor="#FFFFFF" />
+				</LinearLayout>
+				<LinearLayout
+					android:id="@+id/linear24"
+					android:layout_width="match_parent"
+					android:layout_height="wrap_content"
+					android:layout_marginLeft="@dimen/cyfr5dp"
+					android:layout_marginRight="@dimen/cyfr5dp"
+					android:padding="@dimen/cyfr8dp"
+					android:orientation="horizontal">
+					<TextView
+						android:id="@+id/textview20"
+						android:layout_width="wrap_content"
+						android:layout_height="wrap_content"
+						android:text="If the Company is involved in a merger, acquisition or asset sale, Your Personal Data may be transferred. We will provide notice before Your Personal Data is transferred and becomes subject\nto a different Privacy Policy."
+						android:textSize="@dimen/cyfr11sp"
+						android:textColor="#FFFFFF" />
+				</LinearLayout>
+				<LinearLayout
+					android:id="@+id/linear25"
+					android:layout_width="match_parent"
+					android:layout_height="wrap_content"
+					android:layout_marginLeft="@dimen/cyfr5dp"
+					android:layout_marginRight="@dimen/cyfr5dp"
+					android:padding="@dimen/cyfr8dp"
+					android:orientation="horizontal">
+					<TextView
+						android:id="@+id/textview21"
+						android:layout_width="wrap_content"
+						android:layout_height="wrap_content"
+						android:text="- Law enforcement"
+						android:textSize="@dimen/cyfr12sp"
+						android:textStyle="bold"
+						android:textColor="#FFFFFF" />
+				</LinearLayout>
+				<LinearLayout
+					android:id="@+id/linear26"
+					android:layout_width="match_parent"
+					android:layout_height="wrap_content"
+					android:layout_marginLeft="@dimen/cyfr5dp"
+					android:layout_marginRight="@dimen/cyfr5dp"
+					android:padding="@dimen/cyfr8dp"
+					android:orientation="horizontal">
+					<TextView
+						android:id="@+id/textview22"
+						android:layout_width="wrap_content"
+						android:layout_height="wrap_content"
+						android:text="Under certain circumstances, the Company may be required to disclose Your Personal Data if required to do so by law or in response to valid requests by public authorities (e.g. a court or a government agency)."
+						android:textSize="@dimen/cyfr11sp"
+						android:textColor="#FFFFFF" />
+				</LinearLayout>
+				<LinearLayout
+					android:id="@+id/linear27"
+					android:layout_width="match_parent"
+					android:layout_height="wrap_content"
+					android:layout_marginLeft="@dimen/cyfr5dp"
+					android:layout_marginRight="@dimen/cyfr5dp"
+					android:padding="@dimen/cyfr8dp"
+					android:orientation="horizontal">
+					<TextView
+						android:id="@+id/textview23"
+						android:layout_width="wrap_content"
+						android:layout_height="wrap_content"
+						android:text="- Other legal requirements"
+						android:textSize="@dimen/cyfr12sp"
+						android:textStyle="bold"
+						android:textColor="#FFFFFF" />
+				</LinearLayout>
+				<LinearLayout
+					android:id="@+id/linear28"
+					android:layout_width="match_parent"
+					android:layout_height="wrap_content"
+					android:layout_marginLeft="@dimen/cyfr5dp"
+					android:layout_marginRight="@dimen/cyfr5dp"
+					android:padding="@dimen/cyfr8dp"
+					android:orientation="horizontal">
+					<TextView
+						android:id="@+id/textview24"
+						android:layout_width="wrap_content"
+						android:layout_height="wrap_content"
+						android:text="The Company may disclose Your Personal Data in the good\nfaith belief that such action is necessary to:\n\nComply with a legal obligation\n\n1. Protect and defend the rights or property of the Company\n\n2. Prevent or investigate possible wrongdoing in connection with\nthe Service\n\n3. Protect the personal safety of Users of the Service or the\npublic\n\n4. Protect against legal liability\n\n5. Security of Your Personal Data\n\n6. The security of Your Personal Data is important to Us, but remember that no method of transmission over the Internet, or method of electronic storage is 100% secure. While We strive to\nuse commercially acceptable means to protect Your Personal\nData, We cannot guarantee its absolute security."
+						android:textSize="@dimen/cyfr11sp"
+						android:textColor="#FFFFFF" />
+				</LinearLayout>
+				<LinearLayout
+					android:id="@+id/linear29"
+					android:layout_width="match_parent"
+					android:layout_height="wrap_content"
+					android:layout_marginLeft="@dimen/cyfr5dp"
+					android:layout_marginRight="@dimen/cyfr5dp"
+					android:padding="@dimen/cyfr8dp"
+					android:orientation="horizontal">
+					<TextView
+						android:id="@+id/textview25"
+						android:layout_width="wrap_content"
+						android:layout_height="wrap_content"
+						android:text="- Children's Privacy"
+						android:textSize="@dimen/cyfr12sp"
+						android:textStyle="bold"
+						android:textColor="#FFFFFF" />
+				</LinearLayout>
+				<LinearLayout
+					android:id="@+id/linear30"
+					android:layout_width="match_parent"
+					android:layout_height="wrap_content"
+					android:layout_marginLeft="@dimen/cyfr5dp"
+					android:layout_marginRight="@dimen/cyfr5dp"
+					android:padding="@dimen/cyfr8dp"
+					android:orientation="horizontal">
+					<TextView
+						android:id="@+id/textview26"
+						android:layout_width="wrap_content"
+						android:layout_height="wrap_content"
+						android:text="Our Service does not address anyone under the age of 13. We\ndo not knowingly collect personally identifiable information\nfrom anyone under the age of 13. If You are a parent or\nguardian and You are aware that Your child has provided Us\nwith Personal Data, please contact Us. If We become aware that\nWe have collected Personal Data from anyone under the age\nof 13 without verification of parental consent, We take steps to remove that information from Our servers.\n\nIf We need to rely on consent as a legal basis for processing Your information and Your country requires consent from a parent, We may require Your parent's consent before We collect and use that information."
+						android:textSize="@dimen/cyfr11sp"
+						android:textColor="#FFFFFF" />
+				</LinearLayout>
+				<LinearLayout
+					android:id="@+id/linear31"
+					android:layout_width="match_parent"
+					android:layout_height="wrap_content"
+					android:layout_marginLeft="@dimen/cyfr5dp"
+					android:layout_marginRight="@dimen/cyfr5dp"
+					android:padding="@dimen/cyfr8dp"
+					android:orientation="horizontal">
+					<TextView
+						android:id="@+id/textview27"
+						android:layout_width="wrap_content"
+						android:layout_height="wrap_content"
+						android:text="- Links to Other Websites"
+						android:textSize="@dimen/cyfr12sp"
+						android:textStyle="bold"
+						android:textColor="#FFFFFF" />
+				</LinearLayout>
+				<LinearLayout
+					android:id="@+id/linear32"
+					android:layout_width="match_parent"
+					android:layout_height="wrap_content"
+					android:layout_marginLeft="@dimen/cyfr5dp"
+					android:layout_marginRight="@dimen/cyfr5dp"
+					android:padding="@dimen/cyfr8dp"
+					android:orientation="horizontal">
+					<TextView
+						android:id="@+id/textview28"
+						android:layout_width="wrap_content"
+						android:layout_height="wrap_content"
+						android:text="• Changes to this Privacy Policy"
+						android:textSize="@dimen/cyfr14sp"
+						android:textStyle="bold"
+						android:textColor="#FFFFFF" />
+				</LinearLayout>
+				<LinearLayout
+					android:id="@+id/linear33"
+					android:layout_width="match_parent"
+					android:layout_height="wrap_content"
+					android:layout_marginLeft="@dimen/cyfr5dp"
+					android:layout_marginRight="@dimen/cyfr5dp"
+					android:padding="@dimen/cyfr8dp"
+					android:orientation="horizontal">
+					<TextView
+						android:id="@+id/textview29"
+						android:layout_width="wrap_content"
+						android:layout_height="wrap_content"
+						android:text="Our Service may contain links to other websites that are not\noperated by Us. If You click on a third party link, You will be\ndirected to that third party's site. We strongly advise You to\nreview the Privacy Policy of every site You visit.\n\nWe have no control over and assume no responsibility for the content, privacy policies or practices of any third party sites or services.\n_ _ _ _ _ _ _ _ _ _ _ _ _ _\n\nWe may update Our Privacy Policy from time to time. We\nwill notify You of any changes by posting the new Privacy\nPolicy on this page.\n\nWe will let You know via email and/or a prominent notice\non Our Service, prior to the change becoming effective\nand update the &quot;Last updated&quot; date at the top of this\nPrivacy Policy.\n\nYou are advised to review this Privacy Policy periodically\nfor any changes. Changes to this Privacy Policy are\neffective when they are posted on this page."
+						android:textSize="@dimen/cyfr11sp"
+						android:textColor="#FFFFFF" />
+				</LinearLayout>
+				<LinearLayout
+					android:id="@+id/linear34"
+					android:layout_width="match_parent"
+					android:layout_height="wrap_content"
+					android:layout_marginLeft="@dimen/cyfr5dp"
+					android:layout_marginRight="@dimen/cyfr5dp"
+					android:padding="@dimen/cyfr8dp"
+					android:orientation="horizontal">
+					<TextView
+						android:id="@+id/textview30"
+						android:layout_width="wrap_content"
+						android:layout_height="wrap_content"
+						android:text="Contact Us"
+						android:textSize="@dimen/cyfr14sp"
+						android:textStyle="bold"
+						android:textColor="#FFFFFF" />
+				</LinearLayout>
+				<LinearLayout
+					android:id="@+id/linear35"
+					android:layout_width="match_parent"
+					android:layout_height="wrap_content"
+					android:layout_marginLeft="@dimen/cyfr5dp"
+					android:layout_marginRight="@dimen/cyfr5dp"
+					android:padding="@dimen/cyfr8dp"
+					android:orientation="horizontal">
+					<TextView
+						android:id="@+id/textview31"
+						android:layout_width="wrap_content"
+						android:layout_height="wrap_content"
+						android:text="If you have any questions about this Privacy Policy, You can contact us:\n\nBy email:\nratul54343\@gmail.com"
+						android:textSize="@dimen/cyfr11sp"
+						android:textColor="#FFFFFF" />
+				</LinearLayout>
+			</LinearLayout>
+		</ScrollView>
+	</LinearLayout>
+</LinearLayout>

@@ -1,0 +1,61 @@
+<LinearLayout
+	xmlns:android="http://schemas.android.com/apk/res/android"
+	xmlns:app="http://schemas.android.com/apk/res-auto"
+	xmlns:tools="http://schemas.android.com/tools"
+	android:layout_width="match_parent"
+	android:layout_height="match_parent"
+	android:orientation="vertical">
+	<LinearLayout
+		android:id="@+id/linear_base"
+		android:layout_width="@dimen/cyfr115dp"
+		android:layout_height="@dimen/cyfr150dp"
+		android:layout_marginTop="@dimen/cyfr10dp"
+		android:layout_marginBottom="@dimen/cyfr10dp"
+		android:gravity="center_horizontal|center_vertical"
+		android:orientation="vertical">
+		<de.hdodenhof.circleimageview.CircleImageView
+			android:id="@+id/circleimageview_profile_path"
+			android:layout_width="@dimen/cyfr80dp"
+			android:layout_height="@dimen/cyfr80dp"
+			android:layout_marginBottom="@dimen/cyfr10dp"
+			android:src="@drawable/robert_downey_jr"
+			app:civ_border_width="0dp"
+			app:civ_border_color="#888888"
+			app:civ_circle_background_color="#FFFFFF"
+			app:civ_border_overlay="true" />
+		<LinearLayout
+			android:id="@+id/linear1"
+			android:layout_width="@dimen/cyfr95dp"
+			android:layout_height="@dimen/cyfr20dp"
+			android:layout_marginBottom="@dimen/cyfr5dp"
+			android:orientation="horizontal">
+			<TextView
+				android:id="@+id/textview_name"
+				android:focusable="false"
+				android:layout_width="match_parent"
+				android:layout_height="wrap_content"
+				android:gravity="center_horizontal|center_vertical"
+				android:text="Robert Downey"
+				android:textSize="@dimen/cyfr14sp"
+				android:textStyle="bold"
+				android:textColor="#FFFFFF"
+				android:singleLine="true" />
+		</LinearLayout>
+		<LinearLayout
+			android:id="@+id/linear2"
+			android:layout_width="@dimen/cyfr95dp"
+			android:layout_height="@dimen/cyfr20dp"
+			android:orientation="horizontal">
+			<TextView
+				android:id="@+id/textview_character"
+				android:focusable="false"
+				android:layout_width="match_parent"
+				android:layout_height="wrap_content"
+				android:gravity="center_horizontal|center_vertical"
+				android:text="iron Man"
+				android:textSize="@dimen/cyfr14sp"
+				android:textColor="#FFFFFF"
+				android:singleLine="true" />
+		</LinearLayout>
+	</LinearLayout>
+</LinearLayout>

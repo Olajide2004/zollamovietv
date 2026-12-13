@@ -1,0 +1,55 @@
+<LinearLayout
+	xmlns:android="http://schemas.android.com/apk/res/android"
+	xmlns:app="http://schemas.android.com/apk/res-auto"
+	xmlns:tools="http://schemas.android.com/tools"
+	android:layout_width="match_parent"
+	android:layout_height="match_parent"
+	android:orientation="vertical"
+	android:id="@+id/_main">
+	<LinearLayout
+		android:id="@+id/linear_base"
+		android:layout_width="match_parent"
+		android:layout_height="match_parent"
+		android:background="#111111"
+		android:orientation="vertical">
+		<LinearLayout
+			android:id="@+id/linear2"
+			android:layout_width="match_parent"
+			android:layout_height="match_parent"
+			android:padding="@dimen/cyfr8dp"
+			android:gravity="center_horizontal|center_vertical"
+			android:orientation="horizontal"
+			android:layout_weight="1">
+			<LinearLayout
+				android:id="@+id/linear4"
+				android:layout_width="wrap_content"
+				android:layout_height="wrap_content"
+				android:layout_marginTop="@dimen/cyfr25dp"
+				android:padding="@dimen/cyfr8dp"
+				android:orientation="horizontal">
+				<ProgressBar
+					android:id="@+id/progressbar_loading"
+					android:layout_width="@dimen/cyfr45dp"
+					android:layout_height="@dimen/cyfr45dp"
+					android:indeterminate="false"
+					style="?android:progressBarStyle" />
+			</LinearLayout>
+		</LinearLayout>
+		<LinearLayout
+			android:id="@+id/linear3"
+			android:layout_width="match_parent"
+			android:layout_height="@dimen/cyfr50dp"
+			android:layout_marginBottom="@dimen/cyfr55dp"
+			android:gravity="center_horizontal|center_vertical"
+			android:orientation="horizontal">
+			<TextView
+				android:id="@+id/textview_version"
+				android:layout_width="wrap_content"
+				android:layout_height="wrap_content"
+				android:padding="@dimen/cyfr5dp"
+				android:text="1.0"
+				android:textSize="@dimen/cyfr14sp"
+				android:textColor="#FFFFFF" />
+		</LinearLayout>
+	</LinearLayout>
+</LinearLayout>

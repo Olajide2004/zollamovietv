@@ -1,0 +1,39 @@
+<LinearLayout
+	xmlns:android="http://schemas.android.com/apk/res/android"
+	xmlns:app="http://schemas.android.com/apk/res-auto"
+	xmlns:tools="http://schemas.android.com/tools"
+	android:layout_width="match_parent"
+	android:layout_height="match_parent"
+	android:orientation="vertical">
+	<LinearLayout
+		android:id="@+id/linear_base"
+		android:layout_width="wrap_content"
+		android:layout_height="wrap_content"
+		android:layout_marginLeft="@dimen/cyfr5dp"
+		android:layout_marginTop="@dimen/cyfr2dp"
+		android:layout_marginRight="@dimen/cyfr5dp"
+		android:layout_marginBottom="@dimen/cyfr2dp"
+		android:paddingLeft="@dimen/cyfr6dp"
+		android:paddingTop="@dimen/cyfr4dp"
+		android:paddingRight="@dimen/cyfr6dp"
+		android:paddingBottom="@dimen/cyfr4dp"
+		android:background="#1F212A"
+		android:gravity="center_horizontal|center_vertical"
+		android:orientation="vertical">
+		<TextView
+			android:id="@+id/textview_genre"
+			android:focusable="false"
+			android:layout_width="wrap_content"
+			android:layout_height="wrap_content"
+			android:layout_marginLeft="@dimen/cyfr3dp"
+			android:layout_marginRight="@dimen/cyfr3dp"
+			android:paddingLeft="@dimen/cyfr5dp"
+			android:paddingTop="@dimen/cyfr4dp"
+			android:paddingRight="@dimen/cyfr5dp"
+			android:paddingBottom="@dimen/cyfr4dp"
+			android:text="Action &amp; Adventure"
+			android:textSize="@dimen/cyfr16sp"
+			android:textStyle="bold"
+			android:textColor="#FFFFFF" />
+	</LinearLayout>
+</LinearLayout>

@@ -1,0 +1,81 @@
+<LinearLayout
+	xmlns:android="http://schemas.android.com/apk/res/android"
+	xmlns:app="http://schemas.android.com/apk/res-auto"
+	xmlns:tools="http://schemas.android.com/tools"
+	android:layout_width="match_parent"
+	android:layout_height="match_parent"
+	android:orientation="vertical">
+	<RelativeLayout
+		android:id="@+id/linear_base"
+		android:layout_width="@dimen/cyfr200dp"
+		android:layout_height="wrap_content"
+		android:layout_marginLeft="@dimen/cyfr5dp"
+		android:layout_marginRight="@dimen/cyfr5dp"
+		android:background="@android:color/transparent"
+		android:orientation="vertical">
+		<androidx.cardview.widget.CardView
+			android:id="@+id/cardview_main"
+			android:layout_width="@dimen/cyfr200dp"
+			android:layout_height="@dimen/cyfr100dp"
+			app:cardElevation="0dp"
+			app:cardCornerRadius="@dimen/cyfr15dp">
+			<ImageView
+				android:id="@+id/imageview_poster"
+				android:focusable="false"
+				android:layout_width="@dimen/cyfr200dp"
+				android:layout_height="@dimen/cyfr100dp"
+				android:src="@drawable/default_image"
+				android:scaleType="centerCrop" />
+		</androidx.cardview.widget.CardView>
+		<LinearLayout
+			android:id="@+id/linear_shadow"
+			android:layout_width="@dimen/cyfr200dp"
+			android:layout_height="@dimen/cyfr100dp"
+			android:gravity="center_horizontal|bottom"
+			android:orientation="vertical">
+			<LinearLayout
+				android:id="@+id/linear_info1"
+				android:layout_width="match_parent"
+				android:layout_height="wrap_content"
+				android:orientation="horizontal">
+				<TextView
+					android:id="@+id/textview_title_name"
+					android:focusable="false"
+					android:layout_width="wrap_content"
+					android:layout_height="wrap_content"
+					android:padding="@dimen/cyfr8dp"
+					android:text="Season 1"
+					android:textSize="@dimen/cyfr12sp"
+					android:textStyle="bold"
+					android:textColor="#C8DFEA"
+					android:lines="1" />
+			</LinearLayout>
+			<LinearLayout
+				android:id="@+id/linear_info2"
+				android:layout_width="match_parent"
+				android:layout_height="wrap_content"
+				android:orientation="horizontal">
+				<TextView
+					android:id="@+id/textview_epi"
+					android:focusable="false"
+					android:layout_width="wrap_content"
+					android:layout_height="wrap_content"
+					android:padding="@dimen/cyfr8dp"
+					android:text="Episodes : 0"
+					android:textSize="@dimen/cyfr11sp"
+					android:textStyle="bold"
+					android:textColor="#C8DFEA"
+					android:layout_weight="1" />
+				<TextView
+					android:id="@+id/textview_vote"
+					android:focusable="false"
+					android:layout_width="wrap_content"
+					android:layout_height="wrap_content"
+					android:padding="@dimen/cyfr8dp"
+					android:text="5/10 ⭐️"
+					android:textSize="@dimen/cyfr12sp"
+					android:textColor="#C8DFEA" />
+			</LinearLayout>
+		</LinearLayout>
+	</RelativeLayout>
+</LinearLayout>
